@@ -1,0 +1,14 @@
+MySQL:
+  driver: "com.mysql.cj.jdbc.Driver" # MySQL 8.0 如果是 MySQL 5.7 请使用 com.mysql.jdbc.Driver
+  url: "jdbc:mysql://localhost:3306/your_db" # 数据库地址
+  username: "your_username" # 数据库用户名
+  password: "your_password" # 数据库密码
+isLMC: false # 是否运行的服务器为LanternMC服务器
+# 脚下的方块
+SpawnLobby:
+  world: "world" # 世界名称
+  x: 0 # X坐标
+  y: 0 # Y坐标
+  z: 0 # Z坐标
+  yaw: 0 # Yaw
+  pitch: 0 # Pitch

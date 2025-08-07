@@ -1,0 +1,7 @@
+name: 91MCKnockBackFFA
+version: 0.1.4
+main: cn.cyanbukkit.kbffa.cyanlib.launcher.CyanPluginLauncher
+description: An example plugin for CyanBukkit
+authors:
+  - Your Name
+website: https://cyanbukkit.cn
